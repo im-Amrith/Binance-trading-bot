@@ -335,6 +335,27 @@ trading_bot/
 └── trading_bot.log      # Runtime log
 ```
 
+## Execution Proof
+
+Below are screenshots from the Binance Futures Testnet UI confirming the successful placement, routing, and execution of the bot's CLI commands:
+
+### 1. Open Orders (Basic - Limit Orders)
+*Proof of resting limit orders successfully placed in the order book.*
+![Open Limit Orders](proof/basic.png)
+
+### 2. Open Orders (Conditional - Stop Market Orders)
+*Proof of the bot successfully routing advanced order types to the Conditional trigger engine.*
+![Open Stop Market Orders](proof/cond.png)
+
+### 3. Order History
+*Proof of successful Market order executions confirmed by the matching engine.*
+![Order History](proof/order_hist.png)
+
+### 4. Trade History
+*Proof of final trade settlement, matching the executed quantities and total USDT values outputted by our CLI Rich table.*
+![Trade History](proof/trade_hist.png)
+
+
 ## Troubleshooting
 
 | Symptom | Likely cause | What to do |
